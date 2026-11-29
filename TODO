@@ -1,0 +1,6 @@
+---its file for AutisticFloppa---
+
+you can help me with:
+- dodelat' menu_state.lua . .Draw part. Draws title and buttons. Also in update need to add support for input from player.
+  see the docs in the https://github.com/IvanPashaev/RVSN-project/tree/master/docs/rvsn
+  new functions will be added. check this also.
